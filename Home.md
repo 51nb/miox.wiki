@@ -1,1 +1,1 @@
-Welcome to the miox wiki!
+Modern Infrastructure Of Complex SPA
